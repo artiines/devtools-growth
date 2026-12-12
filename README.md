@@ -1,3 +1,13 @@
+---
+title: DevTools & SaaS Growth Hub
+emoji: 📈
+colorFrom: blue
+colorTo: indigo
+sdk: docker
+app_port: 8501
+pinned: false
+---
+
 # DevTools & SaaS Growth Intelligence Hub
 
 A **4-in-1 data analytics & systems portfolio project** combining:
